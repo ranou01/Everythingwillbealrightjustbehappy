@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Everything will be fine</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card {
+    width: 75%;
+    height: 45%;
+    background: white;
+    border: 3px solid #d62828;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(214,40,40,0.15);
+    z-index: 2;
+}
+
+h1 {
+    color: #d62828;
+    font-family: "Great Vibes", cursive;
+    font-size: 55px;
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+.heart {
+    position: absolute;
+    color: #d62828;
+    font-size: 25px;
+    animation: float 8s infinite ease-in;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-20vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>
+        Everything will be fine.<br>
+        Just be happy.
+    </h1>
+</div>
+
+<script>
+for (let i = 0; i < 35; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "♥";
+    heart.style.left = Math.random() * 100 + "%";
+    heart.style.animationDelay = Math.random() * 6 + "s";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
