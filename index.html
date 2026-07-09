@@ -5,7 +5,7 @@
 <title>Everything will be fine</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&display=swap');
 
 body {
     margin: 0;
@@ -33,16 +33,17 @@ body {
 
 h1 {
     color: #d62828;
-    font-family: "Great Vibes", cursive;
-    font-size: 55px;
-    font-weight: normal;
-    line-height: 1.5;
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: 65px;
+    font-weight: 500;
+    line-height: 1.4;
 }
 
 .heart {
     position: absolute;
     color: #d62828;
-    font-size: 25px;
+    font-size: 28px;
     animation: float 8s infinite ease-in;
 }
 
@@ -80,7 +81,7 @@ for (let i = 0; i < 35; i++) {
     heart.innerHTML = "♥";
     heart.style.left = Math.random() * 100 + "%";
     heart.style.animationDelay = Math.random() * 6 + "s";
-    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.fontSize = (15 + Math.random() * 30) + "px";
     document.body.appendChild(heart);
 }
 </script>
